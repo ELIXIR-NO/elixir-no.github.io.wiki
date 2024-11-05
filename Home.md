@@ -1,1 +1,1 @@
-[How to edit MDX files](/How-to-edit-MDX-files)
+[How to edit MDX files](https://github.com/ELIXIR-NO/website/wiki/How-to-edit-MDX-files)
