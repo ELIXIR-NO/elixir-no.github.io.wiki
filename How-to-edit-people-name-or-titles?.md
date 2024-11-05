@@ -4,7 +4,7 @@ All personal information is located in a JSON file within the repository:
 
 [people.json](https://github.com/ELIXIR-NO/website/blob/main/src/data/people.json)
 
-You can follow the same editing process described in the [How to edit MDX files](https://github.com/ELIXIR-NO/website/wiki/How-to-edit-MDX-files) wiki page, as the process is similar and applicable here as well.
+You can follow the same editing process described in the [How to edit MDX files](https://github.com/ELIXIR-NO/website/wiki/How-to-edit-MDX-files%3F) wiki page, as the process is similar and applicable here as well.
 
 ## Understanding the JSON Structure
 
