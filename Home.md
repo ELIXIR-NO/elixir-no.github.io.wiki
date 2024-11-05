@@ -1,1 +1,1 @@
-Welcome to the website wiki!
+[How to edit MDX files](/How-to-edit-MDX-files)
