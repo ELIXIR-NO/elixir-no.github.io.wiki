@@ -45,10 +45,10 @@ When editing, ensure that you modify the `name`, `title`, and other relevant fie
       "name": "University of Bergen",
       "people": [
         {
-          "name": "Sushma Grellscheid",
-          "title": "Professor",
-          "photo": "/assets/people/sushma.png",
-          "profile-url": "https://www4.uib.no/en/find-employees/Sushma.Nagaraja.Grellscheid",
+          "name": "",
+          "title": "",
+          "photo": "",
+          "profile-url": "",
           "affiliations": [],
           "elixir-groups": [
             {
