@@ -1,0 +1,1 @@
+[Content Directory](https://github.com/ELIXIR-NO/website/tree/main/src/content)
